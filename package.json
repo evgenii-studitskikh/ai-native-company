@@ -1,0 +1,24 @@
+{
+  "name": "ai-native-company",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An autonomous, self-operating company: an Owner agent that takes directives, delegates to sub-agents, and escalates to the human only when it must. Slice 1 = the spine.",
+  "packageManager": "pnpm@10.16.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "pnpm -r --parallel typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "pnpm -r build",
+    "dev:worker": "pnpm --filter @anc/worker dev",
+    "dev:web": "pnpm --filter @anc/web dev",
+    "db:migrate": "pnpm --filter @anc/db migrate"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
